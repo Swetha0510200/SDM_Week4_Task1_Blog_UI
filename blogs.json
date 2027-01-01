@@ -1,0 +1,63 @@
+
+[
+    {
+        "id": 1,
+        "title": "Getting Started with Web Development",
+        "category": "Technology",
+        "author": "John Smith",
+        "date": "January 1, 2027",
+        "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800",
+        "description": "Learn the basics of web development and understand how websites are created.",
+        "content": "Web development is the process of creating websites and web applications. HTML provides the structure, CSS handles the design, and JavaScript adds interactive functionality. Learning these three technologies is a great starting point for becoming a web developer."
+    },
+    {
+        "id": 2,
+        "title": "The Importance of Learning Java",
+        "category": "Programming",
+        "author": "David Wilson",
+        "date": "January 2, 2027",
+        "image": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=800",
+        "description": "Discover why Java remains one of the most popular programming languages.",
+        "content": "Java is a popular object-oriented programming language. It is widely used in enterprise applications, web development, and Android development. Learning Java helps programmers understand important concepts such as classes, objects, inheritance, and polymorphism."
+    },
+    {
+        "id": 3,
+        "title": "Tips for Effective Time Management",
+        "category": "Lifestyle",
+        "author": "Sarah Johnson",
+        "date": "January 3, 2027",
+        "image": "https://images.unsplash.com/photo-1506784983877-45594efa4cbe?w=800",
+        "description": "Improve your productivity with simple and effective time management techniques.",
+        "content": "Time management helps you organize your daily activities and achieve your goals. Creating a schedule, setting priorities, avoiding distractions, and taking regular breaks can improve your productivity."
+    },
+    {
+        "id": 4,
+        "title": "Introduction to Artificial Intelligence",
+        "category": "Technology",
+        "author": "Michael Brown",
+        "date": "January 4, 2027",
+        "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800",
+        "description": "Explore artificial intelligence and understand how it is changing the world.",
+        "content": "Artificial Intelligence is a technology that enables machines to perform tasks that normally require human intelligence. AI is used in chatbots, recommendation systems, healthcare, education, and many other industries."
+    },
+    {
+        "id": 5,
+        "title": "How to Build Good Study Habits",
+        "category": "Education",
+        "author": "Emily Davis",
+        "date": "January 5, 2027",
+        "image": "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=800",
+        "description": "Learn practical ways to develop consistent and effective study habits.",
+        "content": "Good study habits help students learn more effectively. Setting daily goals, revising regularly, practicing problems, and maintaining a distraction-free study environment can make learning easier."
+    },
+    {
+        "id": 6,
+        "title": "Understanding the World of Data Science",
+        "category": "Technology",
+        "author": "Robert Taylor",
+        "date": "January 6, 2027",
+        "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800",
+        "description": "Discover how data science helps organizations make better decisions.",
+        "content": "Data science combines statistics, programming, and data analysis to extract useful information from data. Organizations use data science to identify patterns, understand customers, and make informed decisions."
+    }
+]
